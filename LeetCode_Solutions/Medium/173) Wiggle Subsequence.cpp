@@ -1,12 +1,6 @@
 class Solution {
 public:
     int wiggleMaxLength(vector<int>& nums) {
-        
-    }
-};
-class Solution {
-public:
-    int wiggleMaxLength(vector<int>& nums) {
         int up = 1, down = 1;
 
         for (int i = 1; i < nums.size(); i++) {
