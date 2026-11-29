@@ -1,12 +1,6 @@
 class Solution {
 public:
     int combinationSum4(vector<int>& nums, int target) {
-        
-    }
-};
-class Solution {
-public:
-    int combinationSum4(vector<int>& nums, int target) {
         vector<unsigned int> dp(target + 1, 0);
         dp[0] = 1;
 
