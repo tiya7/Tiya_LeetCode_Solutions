@@ -1,15 +1,5 @@
 class Solution {
 public:
-    Solution(ListNode* head) {
-        
-    }
-    
-    int getRandom() {
-        
-    }
-};
-class Solution {
-public:
     ListNode* head;
 
     Solution(ListNode* head) {
