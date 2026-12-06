@@ -1,4 +1,9 @@
-
+class Solution {
+public:
+    NestedInteger deserialize(string s) {
+        
+    }
+};
 
 Avatar
 TiyaGandhi
