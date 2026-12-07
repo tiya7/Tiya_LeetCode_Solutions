@@ -1,12 +1,6 @@
 class Solution {
 public:
     vector<int> lexicalOrder(int n) {
-        
-    }
-};
-class Solution {
-public:
-    vector<int> lexicalOrder(int n) {
         vector<int> ans;
         int curr = 1;
 
