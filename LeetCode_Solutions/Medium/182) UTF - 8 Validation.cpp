@@ -1,12 +1,6 @@
 class Solution {
 public:
     bool validUtf8(vector<int>& data) {
-        
-    }
-};
-class Solution {
-public:
-    bool validUtf8(vector<int>& data) {
         int count = 0;
 
         for (int num : data) {
