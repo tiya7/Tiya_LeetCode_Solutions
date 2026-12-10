@@ -1,12 +1,6 @@
 class Solution {
 public:
     string decodeString(string s) {
-        
-    }
-};
-class Solution {
-public:
-    string decodeString(string s) {
         stack<int> nums;
         stack<string> st;
         string curr = "";
