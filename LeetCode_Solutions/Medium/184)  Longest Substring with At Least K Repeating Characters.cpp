@@ -1,12 +1,6 @@
 class Solution {
 public:
     int longestSubstring(string s, int k) {
-        
-    }
-};
-class Solution {
-public:
-    int longestSubstring(string s, int k) {
         if (s.size() < k)
             return 0;
 
