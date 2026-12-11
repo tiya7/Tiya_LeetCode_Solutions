@@ -1,5 +1,10 @@
 
-
+class Solution {
+public:
+    int longestSubstring(string s, int k) {
+        
+    }
+};
 Avatar
 TiyaGandhi
 Access all features with our Premium subscription!
