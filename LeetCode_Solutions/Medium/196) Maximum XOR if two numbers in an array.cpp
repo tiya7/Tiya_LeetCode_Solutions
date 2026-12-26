@@ -1,12 +1,6 @@
 class Solution {
 public:
     int findMaximumXOR(vector<int>& nums) {
-        
-    }
-};
-class Solution {
-public:
-    int findMaximumXOR(vector<int>& nums) {
         int ans = 0, mask = 0;
 
         for (int i = 30; i >= 0; i--) {
