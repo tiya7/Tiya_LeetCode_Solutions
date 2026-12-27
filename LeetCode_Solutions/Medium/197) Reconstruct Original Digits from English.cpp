@@ -1,12 +1,6 @@
 class Solution {
 public:
     string originalDigits(string s) {
-        
-    }
-};
-class Solution {
-public:
-    string originalDigits(string s) {
         int cnt[26] = {0};
 
         for (char c : s)
