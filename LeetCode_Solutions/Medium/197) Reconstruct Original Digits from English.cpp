@@ -1,5 +1,10 @@
 
-
+class Solution {
+public:
+    string originalDigits(string s) {
+        
+    }
+};
 Avatar
 TiyaGandhi
 Access all features with our Premium subscription!
