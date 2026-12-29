@@ -1,12 +1,6 @@
 class Solution {
 public:
     vector<vector<int>> levelOrder(Node* root) {
-        
-    }
-};
-class Solution {
-public:
-    vector<vector<int>> levelOrder(Node* root) {
         vector<vector<int>> ans;
 
         if (root == NULL)
