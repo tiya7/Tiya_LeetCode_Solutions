@@ -1,6 +1,33 @@
 class Solution {
 public:
     Node* flatten(Node* head) {
-        
+        Node* curr = head;
+
+        while (curr != NULL) {
+            if (curr->child != NULL) {
+                Node* nextNode = curr->next;
+                Node* childHead = flatten(curr->child);
+
+                curr->next = childHead;
+                childHead->prev = curr;
+                curr->child = NULL;
+
+                Node* temp = childHead;
+
+                while (temp->next != NULL) {
+                    temp = temp->next;
+                }
+
+                temp->next = nextNode;
+
+                if (nextNode != NULL) {
+                    nextNode->prev = temp;
+                }
+            }
+
+            curr = curr->next;
+        }
+
+        return head;
     }
 };
