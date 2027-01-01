@@ -1,11 +1,5 @@
 class Solution {
 public:
-    Node* construct(vector<vector<int>>& grid) {
-        
-    }
-};
-class Solution {
-public:
     Node* solve(vector<vector<int>>& grid, int r, int c, int size) {
         int val = grid[r][c];
         bool same = true;
